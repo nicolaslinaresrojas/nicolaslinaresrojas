@@ -2,15 +2,16 @@
 
 **Systems Engineering Student | Applied AI & Healthcare | Full-Stack & Infrastructure Developer**
 
-Welcome to my GitHub! I am a 9th-semester Systems Engineering student at Universidad Industrial de Santander (UIS) with 3+ years of hands-on experience building and shipping real-world software products—from custom POS systems and web infrastructure for international clients to applied AI research in neurology and medical imaging.
+Welcome to my GitHub! I am a 9th-semester Systems Engineering student at Universidad Industrial de Santander (UIS) with 3+ years of hands-on experience building real-world software projects, both independently and for international companies. I'm passionate about combining Artificial Intelligence and software engineering to solve real problems, automate processes, and build practical tools that deliver value to businesses.
 
 ---
 
 ### 👨‍💻 About Me
 
 - 🎓 **Education:** B.S. in Systems Engineering at UIS (Expected Dec 2027) | Coursework: AI, Data Structures, Algorithms, Calculus, Statistics & Physics.
-- 🔬 **Research:** Undergraduate Research Assistant at the **BIVL2AB Research Group** (Biomedical Imaging, Vision, and Learning Lab), applying Machine Learning and Deep Learning to medical imaging and neurological data.
-- 🌐 **Industry Experience:** Webmaster & Hosting Manager for **DMHealth** (US-based medical company, 99.9% uptime) & Freelance Software Engineer building a custom POS system for a restaurant in **London, UK**.
+- 🔬 **Research & AI:** Undergraduate Research Assistant at the **BIVL2AB Research Group** (Biomedical Imaging, Vision, and Learning Lab), developing and training Machine Learning and Deep Learning models—especially for medical data and imaging analysis.
+- 💼 **Software Solutions:** Built custom business software, including a Point of Sale (POS) and automated billing system for a restaurant in **London, UK** featuring order management and thermal receipt printing.
+- 🌐 **Web & Infrastructure:** Experienced building and maintaining websites with **WordPress, HTML, and CSS**, as well as managing hosting, servers, security, and ongoing maintenance for a **US-based medical company (DMHealth)** with 99.9% uptime.
 - 📚 **Teaching:** Remote STEM Tutor (Calculus, Statistics & Physics) for students across Colombia, the US, and the UK.
 - 🤖 **Achievements & Fun Facts:** Former Robotics Programmer (**Robotic1 Team**) — represented Colombia in Honolulu, Hawaii, winning **1st place (Elementary)** and **3rd place (VEX IQ Challenge)** at the 2018 VEX Robotics World Competition! 🏆
 - 🌍 **Languages:** Spanish (Native) | English (Advanced)
@@ -19,7 +20,7 @@ Welcome to my GitHub! I am a 9th-semester Systems Engineering student at Univers
 
 ### 🛠️ Tech Stack & Tools
 
-#### Languages
+#### Languages & Databases
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -30,8 +31,11 @@ Welcome to my GitHub! I am a 9th-semester Systems Engineering student at Univers
 #### AI & Data Science
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
 
-#### Tools & Infrastructure
+#### Web, IDEs & Infrastructure
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -40,12 +44,12 @@ Welcome to my GitHub! I am a 9th-semester Systems Engineering student at Univers
 
 ### 🚀 Featured Projects
 
-- 🧠 **[BIVL2ab Stroke Federated](https://github.com/nicolaslinaresrojas/BIVL2ab_Stroke_Federated)** – Applied Deep Learning & Federated Learning research project focused on stroke / neurological medical data at BIVL2AB.
+- 🧠 **[BIVL2ab Stroke Federated](https://github.com/nicolaslinaresrojas/BIVL2ab_Stroke_Federated)** – Applied Deep Learning & Federated Learning research project focused on stroke / neurological medical data analysis at BIVL2AB.
 - 📈 **[Hybrid LSTM-Transformer for Crypto Forecasting](https://github.com/nicolaslinaresrojas/A-Hybrid-LSTM-Transformer-Approach-for-Cryptocurrency-Price-Forecasting)** – Deep Learning time-series forecasting model combining LSTM and Transformer architectures to predict cryptocurrency prices.
 - 🔍 **[Real vs. Synthetic Image Classification](https://github.com/AleCastro06-collab/Diferenciacion-Entre-imagenes-reales-y-sinteticas-usando-Deep-learning-y-machine-learning)** – Collaborative Machine Learning & Deep Learning project to distinguish between real and AI-generated/synthetic images.
-- 🧾 **[Burritos Joe (POS & Restaurant Software)](https://github.com/nicolaslinaresrojas/burritos-joe)** – Custom software solution built for restaurant operations, order management, and automated billing.
+- 🧾 **[Burritos Joe (POS & Restaurant Software)](https://github.com/nicolaslinaresrojas/burritos-joe)** – Custom POS and automated billing solution built for restaurant operations, order management, and real-time thermal receipt printing.
 - 🌐 **[NatuStudio](https://github.com/nicolaslinaresrojas/NatuStudio)** & **[WebNico](https://github.com/nicolaslinaresrojas/WebNico)** – Web development projects focused on responsive design, UI, and deployment.
-- 🏥 **DMHealth Web & Hosting Infrastructure (USA)** – Ongoing management, security hardening, speed optimization, and feature deployment for a US medical company's corporate platform (99.9% uptime).
+- 🏥 **DMHealth Web & Hosting Infrastructure (USA)** – WordPress, HTML/CSS administration, hosting & server management, security updates, and performance optimization for a US medical company (99.9% uptime).
 
 ---
 
