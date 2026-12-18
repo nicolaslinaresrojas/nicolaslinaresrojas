@@ -53,11 +53,14 @@ Welcome to my GitHub! I am a 9th-semester Systems Engineering student at Univers
 ### 🚀 Featured Projects
 
 - 🧠 **[BIVL2ab Stroke Federated](https://github.com/nicolaslinaresrojas/BIVL2ab_Stroke_Federated)** – Applied Deep Learning & Federated Learning research project focused on stroke / neurological medical data analysis at BIVL2AB.
+- ⚽ **[FutbolAI](https://github.com/popcorner893/FutbolAI)** – Collaborative intelligent sports portal integrating AI to analyze football data, statistics, and news using conversational database agents and predictive modeling.
 - 📈 **[Hybrid LSTM-Transformer for Crypto Forecasting](https://github.com/nicolaslinaresrojas/A-Hybrid-LSTM-Transformer-Approach-for-Cryptocurrency-Price-Forecasting)** – Deep Learning time-series forecasting model combining LSTM and Transformer architectures to predict cryptocurrency prices.
 - 🔍 **[Real vs. Synthetic Image Classification](https://github.com/AleCastro06-collab/Diferenciacion-Entre-imagenes-reales-y-sinteticas-usando-Deep-learning-y-machine-learning)** – Collaborative Machine Learning & Deep Learning project to distinguish between real and AI-generated/synthetic images.
-- 🧾 **[Burritos Joe (POS & Restaurant Software)](https://github.com/nicolaslinaresrojas/burritos-joe)** – Custom POS and automated billing solution built for restaurant operations, order management, and real-time thermal receipt printing.
-- 🌐 **[NatuStudio](https://github.com/nicolaslinaresrojas/NatuStudio)** & **[WebNico](https://github.com/nicolaslinaresrojas/WebNico)** – Web development projects focused on responsive design, UI, and deployment.
+- 🧾 **[Burritos Joe (POS & Restaurant Software)](https://github.com/nicolaslinaresrojas/burritos-joe)** – Custom POS and automated billing solution built with React, Vite, and Tailwind CSS for restaurant operations, order management, and receipt printing.
 - 🏥 **DMHealth Web & Hosting Infrastructure (USA)** – WordPress, HTML/CSS administration, hosting & server management, security updates, and performance optimization for a US medical company (99.9% uptime).
+- 🐍 **[Pro Snake Game (ARM Assembly)](https://github.com/popcorner893/Pro-Snake-Game-ARM-Assembly)** – Collaborative implementation of the classic Snake game built in ARM Assembly with low-level memory management for ARMv7 / CPUlator.
+- 🎮 **Collaborative Game Projects:** **[Cosmic Rush (Shoot 'Em Up)](https://github.com/popcorner893/cosmic-rush-shoot-em-up)** & **[Fleet Battle (Battleship)](https://github.com/popcorner893/fleet-battle-battleship)** – Team-developed interactive games focused on game logic, state management, and UI.
+- 🌐 **[NatuStudio](https://github.com/nicolaslinaresrojas/NatuStudio)** & **[WebNico](https://github.com/nicolaslinaresrojas/WebNico)** – Web development projects focused on responsive design, UI, and deployment.
 
 ---
 
